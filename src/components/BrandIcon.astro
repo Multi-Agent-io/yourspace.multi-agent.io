@@ -1,0 +1,62 @@
+---
+export type BrandIconName = 'bulb' | 'thermometer' | 'shield' | 'server' | 'speaker' | 'phone' | 'house';
+
+interface Props {
+  name: BrandIconName;
+  size?: number;
+  class?: string;
+}
+
+const { name, size = 18, class: cls = '' } = Astro.props;
+
+const icons: Record<BrandIconName, { viewBox: string; body: string }> = {
+  bulb: {
+    viewBox: '-83 5 440 440',
+    body: '<g fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><path d="M84,336 L83,295 C83,265 64,240.8 47.5,222 A120.3,120.3 0 1 1 228.0,222 C211.5,240.8 192.5,265 192.5,295 L191.5,336 Z"/><path d="M23.5,180 H252"/><path d="M90.5,336 V402 L116,430 H159.5 L184,402 V336"/></g>',
+  },
+  thermometer: {
+    viewBox: '842 771 440 440',
+    body: '<g fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><path d="M1026,1035 V847.75 A36.25,36.25 0 0 1 1098.5,847.75 V1035.3 A73,73 0 1 1 1026,1035 Z"/><path d="M1098.5,866 H1133 M1098.5,910 H1133"/><path d="M1062,880 V1069"/><circle cx="1062" cy="1099" r="34" fill="currentColor"/></g>',
+  },
+  shield: {
+    viewBox: '0 0 24 24',
+    body: '<g fill="none" stroke="currentColor" stroke-width="1.64" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></g>',
+  },
+  server: {
+    viewBox: '0 0 24 24',
+    body: '<g fill="none" stroke="currentColor" stroke-width="1.64" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2"/><rect width="20" height="8" x="2" y="14" rx="2" ry="2"/><line x1="6" x2="6.01" y1="6" y2="6"/><line x1="6" x2="6.01" y1="18" y2="18"/></g>',
+  },
+  speaker: {
+    viewBox: '0 0 24 24',
+    body: '<g fill="none" stroke="currentColor" stroke-width="1.64" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M12 6h.01"/><circle cx="12" cy="14" r="4"/><path d="M12 14h.01"/></g>',
+  },
+  phone: {
+    viewBox: '0 0 24 24',
+    body: '<g fill="none" stroke="currentColor" stroke-width="1.64" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g>',
+  },
+  house: {
+    viewBox: '386.5 370.75 440 440',
+    body: '<g fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"><polygon points="438,777 438,559 606.5,404.5 775,559 775,777"/></g>',
+  },
+};
+
+const icon = icons[name];
+---
+
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width={size}
+  height={size}
+  viewBox={icon.viewBox}
+  class={`brand-icon ${cls}`}
+  aria-hidden="true"
+  set:html={icon.body}
+/>
+
+<style>
+  .brand-icon {
+    display: inline-block;
+    flex-shrink: 0;
+    vertical-align: middle;
+  }
+</style>
