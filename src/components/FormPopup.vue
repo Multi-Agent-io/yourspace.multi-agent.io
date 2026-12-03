@@ -26,7 +26,8 @@
             <path d="M90.5,336 V402 L116,430 H159.5 L184,402 V336"/>
           </g>
         </svg>
-        <h2>Консультация и замер - бесплатно</h2>
+        <h2>Консультация, проект или интеграция умного дома под ключ</h2>
+        <p class="popup-free-note">Консультация до 20 минут — бесплатно</p>
         <a href="https://t.me/PaTara43" class="button-light" target="_blank">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
             <path d="m12 24c6.629 0 12-5.371 12-12s-5.371-12-12-12-12 5.371-12 12 5.371 12 12 12zm-6.509-12.26 11.57-4.461c.537-.194 1.006.131.832.943l.001-.001-1.97 9.281c-.146.658-.537.818-1.084.508l-3-2.211-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.121l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953z"/>
@@ -86,8 +87,18 @@ onUnmounted(() => {
 
 h2 {
   line-height: 1.2;
-  font-size: 1.8rem;
+  font-size: 1.55rem;
   margin-bottom: 0;
+}
+
+.popup-free-note {
+  margin: -0.25rem auto 0;
+  padding: 0.3em 0.9em;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-green);
+  background-color: rgba(160, 197, 232, 0.35);
+  border-radius: 2em;
 }
 
 .popup-contacts {

@@ -1,3 +1,8 @@
+import PLESETSKAYA_LIVING from '../assets/img/cases/plesetskaya-living.webp';
+import PLESETSKAYA_KITCHEN from '../assets/img/cases/plesetskaya-kitchen.webp';
+import PLESETSKAYA_BEDROOM_MOB from '../assets/img/cases/plesetskaya-bedroom-mobile.webp';
+import PLESETSKAYA_SERVICE_MOB from '../assets/img/cases/plesetskaya-service-mobile.webp';
+
 import CASE1 from '../assets/img/cases/1.webp';
 import CASE2 from '../assets/img/cases/2.webp';
 import CASE3 from '../assets/img/cases/3.webp';
@@ -18,6 +23,10 @@ type CaseImage = {
 };
 
 export const caseImages: CaseImage[] = [
+  { src: PLESETSKAYA_LIVING, alt: "Плесецкая — дашборд гостиной (свет, камин, ТВ, Станция)" },
+  { src: PLESETSKAYA_KITCHEN, alt: "Плесецкая — дашборд кухни (свет, шторы, тёплый пол)" },
+  { src: PLESETSKAYA_BEDROOM_MOB, alt: "Плесецкая — мобильный интерфейс спальни" },
+  { src: PLESETSKAYA_SERVICE_MOB, alt: "Плесецкая — сервисная панель, автоматизации и батарейки" },
   { src: CASE1, alt: "Пример умного дома" },
   { src: CASE2, alt: "Датчик почвы в земле" },
   { src: CASE3, alt: "Датчик почвы" },

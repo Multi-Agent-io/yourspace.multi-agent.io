@@ -261,6 +261,7 @@ const protocols = [
 
       <div class="home-page-features__actions">
         <a class="button glancing" href={withBase('/automations/')}>Прайс автоматизаций</a>
+        <a class="button-light" href={withBase('/automations/#services')}>Консультация и проект</a>
         <a class="button-light" href={withBase('/automations/#cases')}>Примеры проектов</a>
       </div>
     </div>
@@ -721,7 +722,7 @@ document.addEventListener('DOMContentLoaded', () => {
   .brands-marquee__track {
     display: flex;
     width: max-content;
-    animation: brands-scroll 42s linear infinite;
+    animation: brands-scroll 68s linear infinite;
   }
 
   .brands-marquee:hover .brands-marquee__track {
@@ -920,11 +921,16 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   .home-page-work-steps__pic {
-    max-width: 215px;
-    min-height: 276px;
+    max-width: 240px;
+    min-height: 190px;
     display: flex;
     align-items: center;
     justify-self: center;
+  }
+
+  .home-page-work-steps__pic :global(img) {
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
   }
 
   .home-page-work-steps__pic {
